@@ -60,6 +60,7 @@
     <Compile Include="Assets\ParticleSystems\Scripts\ParticleSystemDestroyer.cs" />
     <Compile Include="Assets\ParticleSystems\Scripts\ExplosionFireAndDebris.cs" />
     <Compile Include="Assets\ParticleSystems\Scripts\ParticleSystemMultiplier.cs" />
+    <Compile Include="Assets\Scitps\GameSession.cs" />
     <Compile Include="Assets\ParticleSystems\Scripts\ExplosionPhysicsForce.cs" />
     <Compile Include="Assets\ParticleSystems\Scripts\ObjectResetter.cs" />
     <Compile Include="Assets\Scitps\Rot Op.cs" />

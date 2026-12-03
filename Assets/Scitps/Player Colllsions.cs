@@ -134,6 +134,9 @@ public class PlayerColllsions : MonoBehaviour
 
             Destroy(coll.gameObject);
         }
+        if(coll.gameObject.CompareTag("respawn"))
+        {
+        }
     }
      
     private IEnumerator Respawn(float delay)
